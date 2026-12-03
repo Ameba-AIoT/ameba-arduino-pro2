@@ -84,7 +84,10 @@ void I2S::begin(void)
 
     mm_module_ctrl(_p_mmf_context, CMD_I2S_GET_PARAMS, (int)_I2SParams);
     _I2SParams->sample_rate = SR_16KHZ;
-    _I2SParams->i2s_direction = I2S_TRX_BOTH;
+    _I2SParams->i2s_direction = I2S_RX_ONLY;
+    _I2SParams->i2s_word_length = 32;
+    _I2SParams->rx_word_length = 16;
+    _I2SParams->rx_channel = I2S_LEFT_CHANNEL;
     mm_module_ctrl(_p_mmf_context, CMD_I2S_SET_PARAMS, (int)_I2SParams);
     mm_module_ctrl(_p_mmf_context, MM_CMD_SET_QUEUE_LEN, 120);
     mm_module_ctrl(_p_mmf_context, MM_CMD_INIT_QUEUE_ITEMS, MMQI_FLAG_STATIC);

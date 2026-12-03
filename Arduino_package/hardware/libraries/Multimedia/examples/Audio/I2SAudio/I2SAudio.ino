@@ -21,7 +21,6 @@ I2S i2s;
 AudioSetting configA(PRESET);
 Audio audio;
 StreamIO i2sAudio(1, 1);
-StreamIO AudioI2S(1, 1);    // 1 Input Audio -> 1 Output Audio
 
 void setup()
 {
@@ -38,10 +37,6 @@ void setup()
     i2sAudio.registerInput(i2s);
     i2sAudio.registerOutput(audio);
     i2sAudio.begin();
-
-    AudioI2S.registerInput(audio);
-    AudioI2S.registerOutput(i2s);
-    AudioI2S.begin();
 }
 
 void loop()
