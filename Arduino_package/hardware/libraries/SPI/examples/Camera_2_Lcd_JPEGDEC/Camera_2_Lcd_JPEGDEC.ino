@@ -35,6 +35,17 @@
  *
  *******************************************************/
 
+/*
+-----------------------------------------------------------------------------
+Special Thanks:
+This example was contributed by Kevin Chen. We extend our
+special thanks to them for sharing this with the community!
+
+Note:
+Users are encouraged to explore the sketch directly
+as dedicated step-by-step guide is unavailable.
+-----------------------------------------------------------------------------
+*/
 #include "VideoStream.h"
 #include "SPI.h"
 #include "AmebaILI9341.h"

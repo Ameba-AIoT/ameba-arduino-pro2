@@ -1,3 +1,10 @@
+/*
+This example demonstrates how to receive thermal image data from the MI48 camera and stream the thermal images over Wi-Fi using RTSP.
+
+Example Guide:
+https://ameba-doc-arduino-sdk.readthedocs-hosted.com/en/latest/ameba_pro2/amb82-mini/Example_Guides/USB/USB%20Host%20CDC%20with%20MI48.html
+*/
+
 #include <WiFi.h>
 #include "VideoStream.h"
 #include "StreamIO.h"
