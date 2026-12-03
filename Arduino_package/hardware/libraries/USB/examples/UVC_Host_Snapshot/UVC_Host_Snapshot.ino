@@ -1,5 +1,5 @@
 /*
-This example demonstrates the USB UVC Host snapshot functionaily of AmebaPro2.
+This example demonstrates the USB UVC Host snapshot functionality of AmebaPro2.
 
 Example Guide:
 https://ameba-doc-arduino-sdk.readthedocs-hosted.com/en/latest/ameba_pro2/amb82-mini/Example_Guides/USB/UVC%20Host%20Snapshot.html
