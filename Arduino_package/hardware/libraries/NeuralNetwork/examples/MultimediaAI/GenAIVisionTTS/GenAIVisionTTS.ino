@@ -2,8 +2,15 @@
 
 This sketch shows the combination examples of GenAIVision, Google TTS and SD card play MP3.
 
-Contributed by: geofrancis
+-----------------------------------------------------------------------------
+Special Thanks:
+This example was contributed by geofrancis. We extend our
+special thanks to them for sharing this with the community!
 
+Note:
+Users are encouraged to explore the sketch directly
+as dedicated step-by-step guide is unavailable.
+-----------------------------------------------------------------------------
 */
 
 String Gemini_key = "";                // paste your generated Gemini API key here

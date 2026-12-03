@@ -25,6 +25,17 @@
  *
  *  2.Before starting the project, please install the TJpg_Decoder library. In the library's configuration file, User_Config.h, comment out line 5 which reads: #define TJPGD_LOAD_SD_LIBRARY
  *******************************************************/
+/*
+-----------------------------------------------------------------------------
+Special Thanks:
+This example was contributed by Kevin Chen. We extend our
+special thanks to them for sharing this with the community!
+
+Note:
+Users are encouraged to explore the sketch directly
+as dedicated step-by-step guide is unavailable.
+-----------------------------------------------------------------------------
+*/
 
 #include "VideoStream.h"
 #include "SPI.h"

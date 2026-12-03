@@ -1,7 +1,15 @@
 /*
 This example demonstrates how to capture an image from the camera and send it to Ollama (a local server for Llava Vision).
 
-Credit: geofrancis
+-----------------------------------------------------------------------------
+Special Thanks:
+This example was contributed by geofrancis. We extend our
+special thanks to them for sharing this with the community!
+
+Note:
+Users are encouraged to explore the sketch directly
+as dedicated step-by-step guide is unavailable.
+-----------------------------------------------------------------------------
 */
 
 #include <WiFi.h>

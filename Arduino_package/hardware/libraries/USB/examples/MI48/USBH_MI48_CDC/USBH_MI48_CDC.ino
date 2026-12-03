@@ -1,3 +1,10 @@
+/*
+This example demonstrates the USB Host CDC functionality of AmebaPro2 in connecting to external MI48.
+
+Example Guide:
+https://ameba-doc-arduino-sdk.readthedocs-hosted.com/en/latest/ameba_pro2/amb82-mini/Example_Guides/USB/USB%20Host%20CDC%20with%20MI48.html
+*/
+
 #include <USBHostCDC.h>
 #include <MI48Protocol.h>
 
