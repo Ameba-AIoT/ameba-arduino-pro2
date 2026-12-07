@@ -10,7 +10,43 @@
       },
 
       "platforms": [
-    {
+	{
+          "name": "Realtek Ameba Boards (32-bit Arm v8M @500MHz)",
+          "architecture": "AmebaPro2",
+          "version": "4.1.1-build20261207",
+          "category": "Contributed",
+          "help": {
+            "online": "https://forum.amebaiot.com/"
+          },
+          "url": "https://github.com/Ameba-AIoT/ameba-arduino-pro2/releases/download/V4.1.1-QC-V17/ameba_pro2-4.1.1-build20261207.tar.gz",
+          "archiveFileName": "ameba_pro2-4.1.1-build20261207.tar.gz",
+          "checksum": "SHA-256:aa8a0bc0b66ef0e3198c569257450649b809a7d9d0d42f39eeebc3fe6604654e",
+          "size": "82827743",
+          "boards": [
+            {"name": "AMB82 (RTL8735B)"},
+            {"name": "AMB82-MINI-V1 (RTL8735B)"},
+			{"name": "AMB82-MINI-V2 (RTL8735B)"},
+            {"name": "AMB82-ZERO (RTL8735B)"}
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "realtek",
+              "name": "ameba_pro2_toolchain",
+              "version": "1.0.2-p1"
+            },
+            {
+              "packager": "realtek",
+              "name": "ameba_pro2_tools",
+              "version": "1.5.1"
+            },
+            {
+              "packager": "realtek",
+              "name": "ameba_pro2_nn_models",
+              "version": "1.0.3"
+            }
+          ]
+        },
+    	{
           "name": "Realtek Ameba Boards (32-bit Arm v8M @500MHz)",
           "architecture": "AmebaPro2",
           "version": "4.1.1-build20261106",
@@ -18,7 +54,7 @@
           "help": {
             "online": "https://forum.amebaiot.com/"
           },
-          "url": "https://github.com/Ameba-AIoT/ameba-arduino-pro2/releases/download/V4.1.1-QC-V16/ameba_pro2-4.1.1-build20261106.tar.gz",
+          "url": "https://github.com/Ameba-AIoT/ameba-arduino-pro2/releases/download/V4.1.1-QC-V17/ameba_pro2-4.1.1-build20261106.tar.gz",
           "archiveFileName": "ameba_pro2-4.1.1-build20261106.tar.gz",
           "checksum": "SHA-256:0a4f1e62dc550df675d222cace8b1258b3fc32ee67397c59043f0014ed65b559",
           "size": "80161665",
@@ -54,7 +90,7 @@
           "help": {
             "online": "https://forum.amebaiot.com/"
           },
-          "url": "https://github.com/Ameba-AIoT/ameba-arduino-pro2/releases/download/V4.1.1-QC-V16/ameba_pro2-4.1.1-build20261030.tar.gz",
+          "url": "https://github.com/Ameba-AIoT/ameba-arduino-pro2/releases/download/V4.1.1-QC-V17/ameba_pro2-4.1.1-build20261030.tar.gz",
           "archiveFileName": "ameba_pro2-4.1.1-build20261030.tar.gz",
           "checksum": "SHA-256:54203de1f8a23b8e6395e285ee2297b9722e03bb7064908e56f8f0cee0d718f8",
           "size": "80151260",
