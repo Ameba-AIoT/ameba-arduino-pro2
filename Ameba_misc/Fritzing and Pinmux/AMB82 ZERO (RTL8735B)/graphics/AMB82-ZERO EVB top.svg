@@ -1,0 +1,1051 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="63.981552mm"  xmlns:xml="http://www.w3.org/XML/1998/namespace" height="133.94339mm" version="1.1" id="svg1" gorn="0" viewBox="0 0 63.981552 133.94339">
+    <desc >
+        <referenceFile >g697.svg</referenceFile>
+    </desc>
+    <defs  id="defs1">
+        <filter width="1.0000096" y="-4.8000001e-06"  style="color-interpolation-filters:sRGB" height="1.0000096" x="-4.8000001e-06" id="filter1182">
+            <feGaussianBlur  id="feGaussianBlur1184" stdDeviation="7.0860001e-06"/>
+        </filter>
+        <filter width="1.0000096" y="-4.8000001e-06"  style="color-interpolation-filters:sRGB" height="1.0000096" x="-4.8000001e-06" id="filter1182-8">
+            <feGaussianBlur  id="feGaussianBlur1184-1" stdDeviation="7.0860001e-06"/>
+        </filter>
+        <style  type="text/css" id="style1">
+      @font-face {
+        font-family:Droid Sans;
+        src: url('data:font/woff2;base64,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') format('woff2');
+      }
+    </style>
+    </defs>
+    <g  transform="translate(-11.323097,-157.63737)">
+        <g >
+            <g >
+                <g >
+                    <g >
+                        <g >
+                            <g >
+                                <g >
+                                    <g >
+                                        <g  id="layer1" gorn="0.2.0.0.0.0.0.0.0.0.0">
+                                            <g  id="g697" gorn="0.2.0.0.0.0.0.0.0.0.0.0">
+                                                <g  transform="matrix(-0.84678219,0,0,-0.85961228,-6.5800423,80.157043)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <path fill="#000000" stroke-width="0.350456" width="72.249985" y="-244.24911"  style="stroke-dasharray:none" height="153.82253" ry="0" rx="0" x="-93.39254" id="rect1" gorn="0.2.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0" d="m -85.89254,-244.24911 h 57.249985 a 7.4999998,7.4999998 45 0 1 7.5,7.49999 l 0,138.82253 a 7.4999998,7.4999998 135 0 1 -7.5,7.5 H -85.89254 a 7.4999998,7.4999998 45 0 1 -7.5,-7.5 v -138.82253 a 7.4999998,7.4999998 135 0 1 7.5,-7.49999 z"/>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(-0.71448531,0,0,-0.71448531,82.872247,286.95048)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g960-8" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0">
+                                                                                        <polygon fill="#404040" points="88.817,18.144 84.882,18.144 83.37,19.655 83.37,23.585 84.882,25.096 88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 "  id="polygon926-2" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <polygon fill="#404040" points="88.817,25.326 84.882,25.326 83.37,26.834 83.37,30.767 84.882,32.28 88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 "  id="polygon927-4" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <polygon fill="#404040" points="88.817,32.502 84.882,32.502 83.37,34.015 83.37,37.948 84.882,39.457 88.817,39.457 92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 "  id="polygon928-5" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <polygon fill="#404040" points="88.817,18.144 84.882,18.144 83.37,19.655 83.37,23.585 84.882,25.096 88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 "  id="polygon929-5" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.3"/>
+                                                                                        <polygon fill="#404040" points="88.817,25.326 84.882,25.326 83.37,26.834 83.37,30.767 84.882,32.28 88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 "  id="polygon930-1" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.4"/>
+                                                                                        <polygon fill="#404040" points="88.817,32.502 84.882,32.502 83.37,34.015 83.37,37.948 84.882,39.457 88.817,39.457 92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 "  id="polygon931-7" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.5"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="34.696999"  height="2.299" x="85.780998" id="rect931-1" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.6"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="34.696999"  height="2.299" x="92.978996" id="rect932-1" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.7"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="27.499001"  height="2.2980001" x="85.780998" id="rect933-5" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.8"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="27.499001"  height="2.2980001" x="92.978996" id="rect934-2" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.9"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="20.301001"  height="2.2980001" x="85.780998" id="rect935-7" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.10"/>
+                                                                                        <rect fill="#8d8455" width="2.299" y="20.301001"  height="2.2980001" x="92.978996" id="rect936-6" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.11"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="20.858"  height="1.183" x="93.537003" id="connector42pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.12"/>
+                                                                                        <polygon fill="#b8af82" points="94.719,20.86 95.278,20.301 92.979,20.301 93.537,20.86 "  id="polygon937-4" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.13"/>
+                                                                                        <polygon fill="#80795b" points="95.278,20.301 95.278,22.599 94.719,22.041 94.719,20.86 "  id="polygon938-2" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.14"/>
+                                                                                        <polygon fill="#5e5b43" points="95.278,22.599 92.979,22.599 93.537,22.041 94.719,22.041 "  id="polygon939-3" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.15"/>
+                                                                                        <polygon fill="#9a916c" points="93.537,22.041 92.979,22.599 92.979,20.301 93.537,20.86 "  id="polygon940-2" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.16"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="20.858"  height="1.183" x="86.338997" id="connector43pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.17"/>
+                                                                                        <polygon fill="#b8af82" points="87.519,20.86 88.077,20.301 85.781,20.301 86.339,20.86 "  id="polygon941-1" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.18"/>
+                                                                                        <polygon fill="#80795b" points="88.077,20.301 88.077,22.599 87.519,22.041 87.519,20.86 "  id="polygon942-6" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.19"/>
+                                                                                        <polygon fill="#5e5b43" points="88.077,22.599 85.781,22.599 86.339,22.041 87.519,22.041 "  id="polygon943-8" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.20"/>
+                                                                                        <polygon fill="#9a916c" points="86.339,22.041 85.781,22.599 85.781,20.301 86.339,20.86 "  id="polygon944-5" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.21"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="28.056"  height="1.184" x="93.537003" id="connector40pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.22"/>
+                                                                                        <polygon fill="#b8af82" points="94.719,28.057 95.278,27.5 92.979,27.5 93.537,28.057 "  id="polygon945-6" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.23"/>
+                                                                                        <polygon fill="#80795b" points="95.278,27.5 95.278,29.796 94.719,29.24 94.719,28.057 "  id="polygon946-1" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.24"/>
+                                                                                        <polygon fill="#5e5b43" points="95.278,29.796 92.979,29.796 93.537,29.24 94.719,29.24 "  id="polygon947-8" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.25"/>
+                                                                                        <polygon fill="#9a916c" points="93.537,29.24 92.979,29.796 92.979,27.5 93.537,28.057 "  id="polygon948-9" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.26"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="28.056"  height="1.184" x="86.338997" id="connector41pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.27"/>
+                                                                                        <polygon fill="#b8af82" points="87.519,28.057 88.077,27.5 85.781,27.5 86.339,28.057 "  id="polygon949-7" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.28"/>
+                                                                                        <polygon fill="#80795b" points="88.077,27.5 88.077,29.796 87.519,29.24 87.519,28.057 "  id="polygon950-9" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.29"/>
+                                                                                        <polygon fill="#5e5b43" points="88.077,29.796 85.781,29.796 86.339,29.24 87.519,29.24 "  id="polygon951-5" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.30"/>
+                                                                                        <polygon fill="#9a916c" points="86.339,29.24 85.781,29.796 85.781,27.5 86.339,28.057 "  id="polygon952-4" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.31"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="35.255001"  height="1.186" x="93.537003" id="connector38pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.32"/>
+                                                                                        <polygon fill="#b8af82" points="94.719,35.256 95.278,34.698 92.979,34.698 93.537,35.256 "  id="polygon953-1" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.33"/>
+                                                                                        <polygon fill="#80795b" points="95.278,34.698 95.278,36.996 94.719,36.441 94.719,35.256 "  id="polygon954-2" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.34"/>
+                                                                                        <polygon fill="#5e5b43" points="95.278,36.996 92.979,36.996 93.537,36.441 94.719,36.441 "  id="polygon955-3" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.35"/>
+                                                                                        <polygon fill="#9a916c" points="93.537,36.441 92.979,36.996 92.979,34.698 93.537,35.256 "  id="polygon956-3" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.36"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="35.255001"  height="1.186" x="86.338997" id="connector39pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.37"/>
+                                                                                        <polygon fill="#b8af82" points="87.519,35.256 88.077,34.698 85.781,34.698 86.339,35.256 "  id="polygon957-1" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.38"/>
+                                                                                        <polygon fill="#80795b" points="88.077,34.698 88.077,36.996 87.519,36.441 87.519,35.256 "  id="polygon958-1" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.39"/>
+                                                                                        <polygon fill="#5e5b43" points="88.077,36.996 85.781,36.996 86.339,36.441 87.519,36.441 "  id="polygon959-3" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.40"/>
+                                                                                        <polygon fill="#9a916c" points="86.339,36.441 85.781,36.996 85.781,34.698 86.339,35.256 "  id="polygon960-8" gorn="0.2.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.41"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="scale(-1)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <circle fill="none" stroke-width="2.77443" r="4.5333848"  style="fill:#f2f2f2;fill-opacity:1" cy="-281.43097" stroke="#9a916c" id="connector4800pin-7" cx="-63.793221" gorn="0.2.0.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0"/>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="scale(-1)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <circle fill="none" stroke-width="2.77443" r="4.5333848"  style="fill:#f2f2f2;fill-opacity:1" cy="-281.43097" stroke="#9a916c" id="circle1" cx="-18.22204" gorn="0.2.0.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0"/>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(-0.71448531,0,0,-0.71448531,82.872247,271.5606)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g337" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0">
+                                                                                        <polygon fill="#404040" points="92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 83.37,19.655 83.37,23.585 84.882,25.096 88.817,25.096 "  id="polygon1" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <polygon fill="#404040" points="92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 83.37,26.834 83.37,30.767 84.882,32.28 88.817,32.28 "  id="polygon2" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <polygon fill="#404040" points="92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 88.817,32.502 84.882,32.502 83.37,34.015 83.37,37.948 84.882,39.457 88.817,39.457 "  id="polygon3" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <polygon fill="#404040" points="92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 83.37,19.655 83.37,23.585 84.882,25.096 88.817,25.096 "  id="polygon4" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.3"/>
+                                                                                        <polygon fill="#404040" points="92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 83.37,26.834 83.37,30.767 84.882,32.28 88.817,32.28 "  id="polygon5" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.4"/>
+                                                                                        <polygon fill="#404040" points="92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 88.817,32.502 84.882,32.502 83.37,34.015 83.37,37.948 84.882,39.457 88.817,39.457 "  id="polygon6" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.5"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="34.696999"  height="2.299" x="85.780998" id="rect6" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.6"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="34.696999"  height="2.299" x="92.978996" id="rect7" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.7"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="27.499001"  height="2.2980001" x="85.780998" id="rect8" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.8"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="27.499001"  height="2.2980001" x="92.978996" id="rect9" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.9"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="20.301001"  height="2.2980001" x="85.780998" id="rect10" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.10"/>
+                                                                                        <rect fill="#8d8455" width="2.299" y="20.301001"  height="2.2980001" x="92.978996" id="rect11" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.11"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="20.858"  height="1.183" x="93.537003" id="connector36pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.12"/>
+                                                                                        <polygon fill="#b8af82" points="92.979,20.301 93.537,20.86 94.719,20.86 95.278,20.301 "  id="polygon12" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.13"/>
+                                                                                        <polygon fill="#80795b" points="94.719,22.041 94.719,20.86 95.278,20.301 95.278,22.599 "  id="polygon13" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.14"/>
+                                                                                        <polygon fill="#5e5b43" points="93.537,22.041 94.719,22.041 95.278,22.599 92.979,22.599 "  id="polygon14" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.15"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,20.301 93.537,20.86 93.537,22.041 92.979,22.599 "  id="polygon15" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.16"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="20.858"  height="1.183" x="86.338997" id="connector37pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.17"/>
+                                                                                        <polygon fill="#b8af82" points="85.781,20.301 86.339,20.86 87.519,20.86 88.077,20.301 "  id="polygon16" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.18"/>
+                                                                                        <polygon fill="#80795b" points="87.519,22.041 87.519,20.86 88.077,20.301 88.077,22.599 "  id="polygon17" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.19"/>
+                                                                                        <polygon fill="#5e5b43" points="86.339,22.041 87.519,22.041 88.077,22.599 85.781,22.599 "  id="polygon18" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.20"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,20.301 86.339,20.86 86.339,22.041 85.781,22.599 "  id="polygon19" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.21"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="28.056"  height="1.184" x="93.537003" id="connector34pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.22"/>
+                                                                                        <polygon fill="#b8af82" points="92.979,27.5 93.537,28.057 94.719,28.057 95.278,27.5 "  id="polygon20" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.23"/>
+                                                                                        <polygon fill="#80795b" points="94.719,29.24 94.719,28.057 95.278,27.5 95.278,29.796 "  id="polygon21" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.24"/>
+                                                                                        <polygon fill="#5e5b43" points="93.537,29.24 94.719,29.24 95.278,29.796 92.979,29.796 "  id="polygon22" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.25"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,27.5 93.537,28.057 93.537,29.24 92.979,29.796 "  id="polygon23" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.26"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="28.056"  height="1.184" x="86.338997" id="connector35pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.27"/>
+                                                                                        <polygon fill="#b8af82" points="85.781,27.5 86.339,28.057 87.519,28.057 88.077,27.5 "  id="polygon24" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.28"/>
+                                                                                        <polygon fill="#80795b" points="87.519,29.24 87.519,28.057 88.077,27.5 88.077,29.796 "  id="polygon25" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.29"/>
+                                                                                        <polygon fill="#5e5b43" points="86.339,29.24 87.519,29.24 88.077,29.796 85.781,29.796 "  id="polygon26" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.30"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,27.5 86.339,28.057 86.339,29.24 85.781,29.796 "  id="polygon27" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.31"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="35.255001"  height="1.186" x="93.537003" id="connector28pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.32"/>
+                                                                                        <polygon fill="#b8af82" points="92.979,34.698 93.537,35.256 94.719,35.256 95.278,34.698 "  id="polygon28" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.33"/>
+                                                                                        <polygon fill="#80795b" points="94.719,36.441 94.719,35.256 95.278,34.698 95.278,36.996 " />
+                                                                                        <polygon fill="#5e5b43" points="93.537,36.441 94.719,36.441 95.278,36.996 92.979,36.996 "  id="polygon30" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.35"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,34.698 93.537,35.256 93.537,36.441 92.979,36.996 "  id="polygon31" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.36"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="35.255001"  height="1.186" x="86.338997" id="connector29pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.37"/>
+                                                                                        <polygon fill="#b8af82" points="85.781,34.698 86.339,35.256 87.519,35.256 88.077,34.698 "  id="polygon32" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.38"/>
+                                                                                        <polygon fill="#80795b" points="87.519,36.441 87.519,35.256 88.077,34.698 88.077,36.996 "  id="polygon33" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.39"/>
+                                                                                        <polygon fill="#5e5b43" points="86.339,36.441 87.519,36.441 88.077,36.996 85.781,36.996 "  id="polygon34" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.40"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,34.698 86.339,35.256 86.339,36.441 85.781,36.996 "  id="polygon35" gorn="0.2.0.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0.41"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(-0.71448531,0,0,-0.71448531,82.872247,256.17071)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g371" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0">
+                                                                                        <polygon fill="#404040" points="83.37,23.585 84.882,25.096 88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 83.37,19.655 "  id="polygon337" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <polygon fill="#404040" points="83.37,30.767 84.882,32.28 88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 83.37,26.834 "  id="polygon338" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <polygon fill="#404040" points="83.37,37.948 84.882,39.457 88.817,39.457 92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 88.817,32.502 84.882,32.502 83.37,34.015 "  id="polygon339" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <polygon fill="#404040" points="83.37,23.585 84.882,25.096 88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 83.37,19.655 "  id="polygon340" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.3"/>
+                                                                                        <polygon fill="#404040" points="83.37,30.767 84.882,32.28 88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 83.37,26.834 "  id="polygon341" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.4"/>
+                                                                                        <polygon fill="#404040" points="83.37,37.948 84.882,39.457 88.817,39.457 92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 88.817,32.502 84.882,32.502 83.37,34.015 "  id="polygon342" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.5"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="34.696999"  height="2.299" x="85.780998" id="rect342" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.6"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="34.696999"  height="2.299" x="92.978996" id="rect343" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.7"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="27.499001"  height="2.2980001" x="85.780998" id="rect344" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.8"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="27.499001"  height="2.2980001" x="92.978996" id="rect345" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.9"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="20.301001"  height="2.2980001" x="85.780998" id="rect346" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.10"/>
+                                                                                        <rect fill="#8d8455" width="2.299" y="20.301001"  height="2.2980001" x="92.978996" id="rect347" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.11"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="20.858"  height="1.183" x="93.537003" id="connector26pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.12"/>
+                                                                                        <polygon fill="#b8af82" points="93.537,20.86 94.719,20.86 95.278,20.301 92.979,20.301 "  id="polygon348" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.13"/>
+                                                                                        <polygon fill="#80795b" points="94.719,20.86 95.278,20.301 95.278,22.599 94.719,22.041 "  id="polygon349" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.14"/>
+                                                                                        <polygon fill="#5e5b43" points="94.719,22.041 95.278,22.599 92.979,22.599 93.537,22.041 "  id="polygon350" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.15"/>
+                                                                                        <polygon fill="#9a916c" points="93.537,20.86 93.537,22.041 92.979,22.599 92.979,20.301 "  id="polygon351" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.16"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="20.858"  height="1.183" x="86.338997" id="connector27pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.17"/>
+                                                                                        <polygon fill="#b8af82" points="86.339,20.86 87.519,20.86 88.077,20.301 85.781,20.301 "  id="polygon352" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.18"/>
+                                                                                        <polygon fill="#80795b" points="87.519,20.86 88.077,20.301 88.077,22.599 87.519,22.041 "  id="polygon353" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.19"/>
+                                                                                        <polygon fill="#5e5b43" points="87.519,22.041 88.077,22.599 85.781,22.599 86.339,22.041 "  id="polygon354" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.20"/>
+                                                                                        <polygon fill="#9a916c" points="86.339,20.86 86.339,22.041 85.781,22.599 85.781,20.301 "  id="polygon355" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.21"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="28.056"  height="1.184" x="93.537003" id="connector24pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.22"/>
+                                                                                        <polygon fill="#b8af82" points="93.537,28.057 94.719,28.057 95.278,27.5 92.979,27.5 "  id="polygon356" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.23"/>
+                                                                                        <polygon fill="#80795b" points="94.719,28.057 95.278,27.5 95.278,29.796 94.719,29.24 "  id="polygon357" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.24"/>
+                                                                                        <polygon fill="#5e5b43" points="94.719,29.24 95.278,29.796 92.979,29.796 93.537,29.24 "  id="polygon358" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.25"/>
+                                                                                        <polygon fill="#9a916c" points="93.537,28.057 93.537,29.24 92.979,29.796 92.979,27.5 "  id="polygon359" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.26"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="28.056"  height="1.184" x="86.338997" id="connector25pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.27"/>
+                                                                                        <polygon fill="#b8af82" points="86.339,28.057 87.519,28.057 88.077,27.5 85.781,27.5 "  id="polygon360" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.28"/>
+                                                                                        <polygon fill="#80795b" points="87.519,28.057 88.077,27.5 88.077,29.796 87.519,29.24 "  id="polygon361" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.29"/>
+                                                                                        <polygon fill="#5e5b43" points="87.519,29.24 88.077,29.796 85.781,29.796 86.339,29.24 "  id="polygon362" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.30"/>
+                                                                                        <polygon fill="#9a916c" points="86.339,28.057 86.339,29.24 85.781,29.796 85.781,27.5 "  id="polygon363" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.31"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="35.255001"  height="1.186" x="93.537003" id="connector22pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.32"/>
+                                                                                        <polygon fill="#b8af82" points="93.537,35.256 94.719,35.256 95.278,34.698 92.979,34.698 "  id="polygon364" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.33"/>
+                                                                                        <polygon fill="#80795b" points="94.719,35.256 95.278,34.698 95.278,36.996 94.719,36.441 "  id="polygon365" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.34"/>
+                                                                                        <polygon fill="#5e5b43" points="94.719,36.441 95.278,36.996 92.979,36.996 93.537,36.441 "  id="polygon366" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.35"/>
+                                                                                        <polygon fill="#9a916c" points="93.537,35.256 93.537,36.441 92.979,36.996 92.979,34.698 "  id="polygon367" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.36"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="35.255001"  height="1.186" x="86.338997" id="connector23pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.37"/>
+                                                                                        <polygon fill="#b8af82" points="86.339,35.256 87.519,35.256 88.077,34.698 85.781,34.698 "  id="polygon368" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.38"/>
+                                                                                        <polygon fill="#80795b" points="87.519,35.256 88.077,34.698 88.077,36.996 87.519,36.441 "  id="polygon369" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.39"/>
+                                                                                        <polygon fill="#5e5b43" points="87.519,36.441 88.077,36.996 85.781,36.996 86.339,36.441 "  id="polygon370" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.40"/>
+                                                                                        <polygon fill="#9a916c" points="86.339,35.256 86.339,36.441 85.781,36.996 85.781,34.698 "  id="polygon371" gorn="0.2.0.0.0.0.0.0.0.0.0.0.5.0.0.0.0.0.0.0.0.0.41"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(-0.71448531,0,0,-0.71448531,82.872247,240.78082)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g406" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0">
+                                                                                        <polygon fill="#404040" points="88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 83.37,19.655 83.37,23.585 84.882,25.096 "  id="polygon372" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <polygon fill="#404040" points="88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 83.37,26.834 83.37,30.767 84.882,32.28 "  id="polygon373" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <polygon fill="#404040" points="88.817,39.457 92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 88.817,32.502 84.882,32.502 83.37,34.015 83.37,37.948 84.882,39.457 "  id="polygon374" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <polygon fill="#404040" points="88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 83.37,19.655 83.37,23.585 84.882,25.096 "  id="polygon375" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.3"/>
+                                                                                        <polygon fill="#404040" points="88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 83.37,26.834 83.37,30.767 84.882,32.28 "  id="polygon376" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.4"/>
+                                                                                        <polygon fill="#404040" points="88.817,39.457 92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 88.817,32.502 84.882,32.502 83.37,34.015 83.37,37.948 84.882,39.457 "  id="polygon377" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.5"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="34.696999"  height="2.299" x="85.780998" id="rect377" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.6"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="34.696999"  height="2.299" x="92.978996" id="rect378" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.7"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="27.499001"  height="2.2980001" x="85.780998" id="rect379" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.8"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="27.499001"  height="2.2980001" x="92.978996" id="rect380" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.9"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="20.301001"  height="2.2980001" x="85.780998" id="rect381" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.10"/>
+                                                                                        <rect fill="#8d8455" width="2.299" y="20.301001"  height="2.2980001" x="92.978996" id="rect382" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.11"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="20.858"  height="1.183" x="93.537003" id="connector20pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.12"/>
+                                                                                        <polygon fill="#b8af82" points="95.278,20.301 92.979,20.301 93.537,20.86 94.719,20.86 "  id="polygon383" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.13"/>
+                                                                                        <polygon fill="#80795b" points="95.278,22.599 94.719,22.041 94.719,20.86 95.278,20.301 "  id="polygon384" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.14"/>
+                                                                                        <polygon fill="#5e5b43" points="92.979,22.599 93.537,22.041 94.719,22.041 95.278,22.599 "  id="polygon385" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.15"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,22.599 92.979,20.301 93.537,20.86 93.537,22.041 "  id="polygon386" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.16"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="20.858"  height="1.183" x="86.338997" id="connector21pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.17"/>
+                                                                                        <polygon fill="#b8af82" points="88.077,20.301 85.781,20.301 86.339,20.86 87.519,20.86 " />
+                                                                                        <polygon fill="#80795b" points="88.077,22.599 87.519,22.041 87.519,20.86 88.077,20.301 "  id="polygon388" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.19"/>
+                                                                                        <polygon fill="#5e5b43" points="85.781,22.599 86.339,22.041 87.519,22.041 88.077,22.599 "  id="polygon389" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.20"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,22.599 85.781,20.301 86.339,20.86 86.339,22.041 "  id="polygon390" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.21"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="28.056"  height="1.184" x="93.537003" id="connector18pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.22"/>
+                                                                                        <polygon fill="#b8af82" points="95.278,27.5 92.979,27.5 93.537,28.057 94.719,28.057 "  id="polygon391" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.23"/>
+                                                                                        <polygon fill="#80795b" points="95.278,29.796 94.719,29.24 94.719,28.057 95.278,27.5 "  id="polygon392" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.24"/>
+                                                                                        <polygon fill="#5e5b43" points="92.979,29.796 93.537,29.24 94.719,29.24 95.278,29.796 "  id="polygon393" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.25"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,29.796 92.979,27.5 93.537,28.057 93.537,29.24 "  id="polygon394" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.26"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="28.056"  height="1.184" x="86.338997" id="connector19pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.27"/>
+                                                                                        <polygon fill="#b8af82" points="88.077,27.5 85.781,27.5 86.339,28.057 87.519,28.057 "  id="polygon395" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.28"/>
+                                                                                        <polygon fill="#80795b" points="88.077,29.796 87.519,29.24 87.519,28.057 88.077,27.5 "  id="polygon396" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.29"/>
+                                                                                        <polygon fill="#5e5b43" points="85.781,29.796 86.339,29.24 87.519,29.24 88.077,29.796 "  id="polygon397" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.30"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,29.796 85.781,27.5 86.339,28.057 86.339,29.24 "  id="polygon398" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.31"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="35.255001"  height="1.186" x="93.537003" id="connector16pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.32"/>
+                                                                                        <polygon fill="#b8af82" points="95.278,34.698 92.979,34.698 93.537,35.256 94.719,35.256 "  id="polygon399" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.33"/>
+                                                                                        <polygon fill="#80795b" points="95.278,36.996 94.719,36.441 94.719,35.256 95.278,34.698 "  id="polygon400" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.34"/>
+                                                                                        <polygon fill="#5e5b43" points="92.979,36.996 93.537,36.441 94.719,36.441 95.278,36.996 "  id="polygon401" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.35"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,36.996 92.979,34.698 93.537,35.256 93.537,36.441 "  id="polygon402" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.36"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="35.255001"  height="1.186" x="86.338997" id="connector17pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.37"/>
+                                                                                        <polygon fill="#b8af82" points="88.077,34.698 85.781,34.698 86.339,35.256 87.519,35.256 "  id="polygon403" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.38"/>
+                                                                                        <polygon fill="#80795b" points="88.077,36.996 87.519,36.441 87.519,35.256 88.077,34.698 "  id="polygon404" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.39"/>
+                                                                                        <polygon fill="#5e5b43" points="85.781,36.996 86.339,36.441 87.519,36.441 88.077,36.996 "  id="polygon405" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.40"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,36.996 85.781,34.698 86.339,35.256 86.339,36.441 "  id="polygon406" gorn="0.2.0.0.0.0.0.0.0.0.0.0.6.0.0.0.0.0.0.0.0.0.41"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(-0.71448531,0,0,-0.71448531,82.872247,225.39093)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g443" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0">
+                                                                                        <polygon fill="#404040" points="84.882,25.096 88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 83.37,19.655 83.37,23.585 "  id="polygon407" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <polygon fill="#404040" points="84.882,32.28 88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 83.37,26.834 83.37,30.767 "  id="polygon408" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <polygon fill="#404040" points="84.882,39.457 88.817,39.457 92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 88.817,32.502 84.882,32.502 83.37,34.015 83.37,37.948 "  id="polygon409" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <polygon fill="#404040" points="84.882,25.096 88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 83.37,19.655 83.37,23.585 "  id="polygon410" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.3"/>
+                                                                                        <polygon fill="#404040" points="84.882,32.28 88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 83.37,26.834 83.37,30.767 "  id="polygon411" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.4"/>
+                                                                                        <polygon fill="#404040" points="84.882,39.457 88.817,39.457 92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 88.817,32.502 84.882,32.502 83.37,34.015 83.37,37.948 "  id="polygon412" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.5"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="34.696999"  height="2.299" x="85.780998" id="rect412" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.6"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="34.696999"  height="2.299" x="92.978996" id="rect413" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.7"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="27.499001"  height="2.2980001" x="85.780998" id="rect414" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.8"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="27.499001"  height="2.2980001" x="92.978996" id="rect415" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.9"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="20.301001"  height="2.2980001" x="85.780998" id="rect416" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.10"/>
+                                                                                        <rect fill="#8d8455" width="2.299" y="20.301001"  height="2.2980001" x="92.978996" id="rect417" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.11"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="20.858"  height="1.183" x="93.537003" id="connector14pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.12"/>
+                                                                                        <polygon fill="#b8af82" points="94.719,20.86 95.278,20.301 92.979,20.301 93.537,20.86 "  id="polygon418" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.13"/>
+                                                                                        <polygon fill="#80795b" points="95.278,20.301 95.278,22.599 94.719,22.041 94.719,20.86 "  id="polygon419" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.14"/>
+                                                                                        <polygon fill="#5e5b43" points="95.278,22.599 92.979,22.599 93.537,22.041 94.719,22.041 "  id="polygon420" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.15"/>
+                                                                                        <polygon fill="#9a916c" points="93.537,22.041 92.979,22.599 92.979,20.301 93.537,20.86 "  id="polygon421" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.16"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="20.858"  height="1.183" x="86.338997" id="connector15pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.17"/>
+                                                                                        <polygon fill="#b8af82" points="87.519,20.86 88.077,20.301 85.781,20.301 86.339,20.86 "  id="polygon422" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.18"/>
+                                                                                        <polygon fill="#80795b" points="88.077,20.301 88.077,22.599 87.519,22.041 87.519,20.86 "  id="polygon423" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.19"/>
+                                                                                        <polygon fill="#5e5b43" points="88.077,22.599 85.781,22.599 86.339,22.041 87.519,22.041 "  id="polygon424" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.20"/>
+                                                                                        <polygon fill="#9a916c" points="86.339,22.041 85.781,22.599 85.781,20.301 86.339,20.86 "  id="polygon425" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.21"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="28.056"  height="1.184" x="93.537003" id="connector12pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.22"/>
+                                                                                        <polygon fill="#b8af82" points="94.719,28.057 95.278,27.5 92.979,27.5 93.537,28.057 "  id="polygon426" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.23"/>
+                                                                                        <polygon fill="#80795b" points="95.278,27.5 95.278,29.796 94.719,29.24 94.719,28.057 "  id="polygon427" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.24"/>
+                                                                                        <polygon fill="#5e5b43" points="95.278,29.796 92.979,29.796 93.537,29.24 94.719,29.24 "  id="polygon428" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.25"/>
+                                                                                        <polygon fill="#9a916c" points="93.537,29.24 92.979,29.796 92.979,27.5 93.537,28.057 "  id="polygon429" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.26"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="28.056"  height="1.184" x="86.338997" id="connector13pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.27"/>
+                                                                                        <polygon fill="#b8af82" points="87.519,28.057 88.077,27.5 85.781,27.5 86.339,28.057 "  id="polygon430" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.28"/>
+                                                                                        <polygon fill="#80795b" points="88.077,27.5 88.077,29.796 87.519,29.24 87.519,28.057 "  id="polygon431" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.29"/>
+                                                                                        <polygon fill="#5e5b43" points="88.077,29.796 85.781,29.796 86.339,29.24 87.519,29.24 "  id="polygon432" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.30"/>
+                                                                                        <polygon fill="#9a916c" points="86.339,29.24 85.781,29.796 85.781,27.5 86.339,28.057 "  id="polygon433" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.31"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="35.255001"  height="1.186" x="93.537003" id="connector10pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.32"/>
+                                                                                        <polygon fill="#b8af82" points="94.719,35.256 95.278,34.698 92.979,34.698 93.537,35.256 "  id="polygon434" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.33"/>
+                                                                                        <polygon fill="#80795b" points="95.278,34.698 95.278,36.996 94.719,36.441 94.719,35.256 "  id="polygon435" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.34"/>
+                                                                                        <polygon fill="#5e5b43" points="95.278,36.996 92.979,36.996 93.537,36.441 94.719,36.441 "  id="polygon436" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.35"/>
+                                                                                        <polygon fill="#9a916c" points="93.537,36.441 92.979,36.996 92.979,34.698 93.537,35.256 "  id="polygon437" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.36"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="35.255001"  height="1.186" x="86.338997" id="connector11pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.37"/>
+                                                                                        <polygon fill="#b8af82" points="87.519,35.256 88.077,34.698 85.781,34.698 86.339,35.256 "  id="polygon438" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.38"/>
+                                                                                        <polygon fill="#80795b" points="88.077,34.698 88.077,36.996 87.519,36.441 87.519,35.256 "  id="polygon439" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.39"/>
+                                                                                        <polygon fill="#5e5b43" points="88.077,36.996 85.781,36.996 86.339,36.441 87.519,36.441 "  id="polygon440" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.40"/>
+                                                                                        <polygon fill="#9a916c" points="86.339,36.441 85.781,36.996 85.781,34.698 86.339,35.256 "  id="polygon441" gorn="0.2.0.0.0.0.0.0.0.0.0.0.7.0.0.0.0.0.0.0.0.0.41"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(-0.71448531,0,0,-0.71448531,82.872247,210.00104)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g479" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0">
+                                                                                        <polygon fill="#404040" points="83.37,19.655 83.37,23.585 84.882,25.096 88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 "  id="polygon443" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <polygon fill="#404040" points="83.37,26.834 83.37,30.767 84.882,32.28 88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 "  id="polygon444" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <polygon fill="#404040" points="83.37,34.015 83.37,37.948 84.882,39.457 88.817,39.457 92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 88.817,32.502 84.882,32.502 "  id="polygon445" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <polygon fill="#404040" points="83.37,19.655 83.37,23.585 84.882,25.096 88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 "  id="polygon446" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.3"/>
+                                                                                        <polygon fill="#404040" points="83.37,26.834 83.37,30.767 84.882,32.28 88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 "  id="polygon447" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.4"/>
+                                                                                        <polygon fill="#404040" points="83.37,34.015 83.37,37.948 84.882,39.457 88.817,39.457 92.156,39.457 96.088,39.457 97.6,37.948 97.6,34.015 96.088,32.502 92.156,32.502 88.817,32.502 84.882,32.502 "  id="polygon448" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.5"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="34.696999"  height="2.299" x="85.780998" id="rect448" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.6"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="34.696999"  height="2.299" x="92.978996" id="rect449" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.7"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="27.499001"  height="2.2980001" x="85.780998" id="rect450" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.8"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="27.499001"  height="2.2980001" x="92.978996" id="rect451" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.9"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="20.301001"  height="2.2980001" x="85.780998" id="rect452" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.10"/>
+                                                                                        <rect fill="#8d8455" width="2.299" y="20.301001"  height="2.2980001" x="92.978996" id="rect453" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.11"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="20.858"  height="1.183" x="93.537003" id="connector8pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.12"/>
+                                                                                        <polygon fill="#b8af82" points="92.979,20.301 93.537,20.86 94.719,20.86 95.278,20.301 "  id="polygon454" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.13"/>
+                                                                                        <polygon fill="#80795b" points="94.719,22.041 94.719,20.86 95.278,20.301 95.278,22.599 "  id="polygon455" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.14"/>
+                                                                                        <polygon fill="#5e5b43" points="93.537,22.041 94.719,22.041 95.278,22.599 92.979,22.599 "  id="polygon456" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.15"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,20.301 93.537,20.86 93.537,22.041 92.979,22.599 "  id="polygon457" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.16"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="20.858"  height="1.183" x="86.338997" id="connector9pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.17"/>
+                                                                                        <polygon fill="#b8af82" points="85.781,20.301 86.339,20.86 87.519,20.86 88.077,20.301 "  id="polygon458" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.18"/>
+                                                                                        <polygon fill="#80795b" points="87.519,22.041 87.519,20.86 88.077,20.301 88.077,22.599 "  id="polygon459" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.19"/>
+                                                                                        <polygon fill="#5e5b43" points="86.339,22.041 87.519,22.041 88.077,22.599 85.781,22.599 "  id="polygon460" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.20"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,20.301 86.339,20.86 86.339,22.041 85.781,22.599 "  id="polygon461" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.21"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="28.056"  height="1.184" x="93.537003" id="connector6pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.22"/>
+                                                                                        <polygon fill="#b8af82" points="92.979,27.5 93.537,28.057 94.719,28.057 95.278,27.5 "  id="polygon462" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.23"/>
+                                                                                        <polygon fill="#80795b" points="94.719,29.24 94.719,28.057 95.278,27.5 95.278,29.796 "  id="polygon463" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.24"/>
+                                                                                        <polygon fill="#5e5b43" points="93.537,29.24 94.719,29.24 95.278,29.796 92.979,29.796 "  id="polygon464" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.25"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,27.5 93.537,28.057 93.537,29.24 92.979,29.796 "  id="polygon465" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.26"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="28.056"  height="1.184" x="86.338997" id="connector7pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.27"/>
+                                                                                        <polygon fill="#b8af82" points="85.781,27.5 86.339,28.057 87.519,28.057 88.077,27.5 "  id="polygon466" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.28"/>
+                                                                                        <polygon fill="#80795b" points="87.519,29.24 87.519,28.057 88.077,27.5 88.077,29.796 "  id="polygon467" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.29"/>
+                                                                                        <polygon fill="#5e5b43" points="86.339,29.24 87.519,29.24 88.077,29.796 85.781,29.796 "  id="polygon468" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.30"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,27.5 86.339,28.057 86.339,29.24 85.781,29.796 "  id="polygon469" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.31"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="35.255001"  height="1.186" x="93.537003" id="connector4pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.32"/>
+                                                                                        <polygon fill="#b8af82" points="92.979,34.698 93.537,35.256 94.719,35.256 95.278,34.698 "  id="polygon470" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.33"/>
+                                                                                        <polygon fill="#80795b" points="94.719,36.441 94.719,35.256 95.278,34.698 95.278,36.996 "  id="polygon471" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.34"/>
+                                                                                        <polygon fill="#5e5b43" points="93.537,36.441 94.719,36.441 95.278,36.996 92.979,36.996 "  id="polygon472" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.35"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,34.698 93.537,35.256 93.537,36.441 92.979,36.996 "  id="polygon473" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.36"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="35.255001"  height="1.186" x="86.338997" id="connector5pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.37"/>
+                                                                                        <polygon fill="#b8af82" points="85.781,34.698 86.339,35.256 87.519,35.256 88.077,34.698 "  id="polygon474" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.38"/>
+                                                                                        <polygon fill="#80795b" points="87.519,36.441 87.519,35.256 88.077,34.698 88.077,36.996 "  id="polygon475" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.39"/>
+                                                                                        <polygon fill="#5e5b43" points="86.339,36.441 87.519,36.441 88.077,36.996 85.781,36.996 "  id="polygon476" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.40"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,34.698 86.339,35.256 86.339,36.441 85.781,36.996 "  id="polygon477" gorn="0.2.0.0.0.0.0.0.0.0.0.0.8.0.0.0.0.0.0.0.0.0.41"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(-0.71448531,0,0,-0.71448531,82.872247,194.61114)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g609" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0">
+                                                                                        <polygon fill="#404040" points="96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 83.37,19.655 83.37,23.585 84.882,25.096 88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 "  id="polygon479" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <polygon fill="#404040" points="96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 83.37,26.834 83.37,30.767 84.882,32.28 88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 "  id="polygon480" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <polygon fill="#404040" points="96.088,18.144 92.156,18.144 88.817,18.144 84.882,18.144 83.37,19.655 83.37,23.585 84.882,25.096 88.817,25.096 92.156,25.096 96.088,25.096 97.6,23.585 97.6,19.655 "  id="polygon482" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <polygon fill="#404040" points="96.088,25.326 92.156,25.326 88.817,25.326 84.882,25.326 83.37,26.834 83.37,30.767 84.882,32.28 88.817,32.28 92.156,32.28 96.088,32.28 97.6,30.767 97.6,26.834 "  id="polygon483" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.3"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="27.499001"  height="2.2980001" x="85.780998" id="rect486" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.4"/>
+                                                                                        <rect fill="#8d8c8c" width="2.299" y="27.499001"  height="2.2980001" x="92.978996" id="rect487" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.5"/>
+                                                                                        <rect fill="#8d8c8c" width="2.2969999" y="20.301001"  height="2.2980001" x="85.780998" id="rect488" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.6"/>
+                                                                                        <rect fill="#8d8455" width="2.299" y="20.301001"  height="2.2980001" x="92.978996" id="rect489" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.7"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="20.858"  height="1.183" x="93.537003" id="connector2pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.8"/>
+                                                                                        <polygon fill="#b8af82" points="92.979,20.301 93.537,20.86 94.719,20.86 95.278,20.301 "  id="polygon490" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.9"/>
+                                                                                        <polygon fill="#80795b" points="94.719,22.041 94.719,20.86 95.278,20.301 95.278,22.599 "  id="polygon491" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.10"/>
+                                                                                        <polygon fill="#5e5b43" points="93.537,22.041 94.719,22.041 95.278,22.599 92.979,22.599 "  id="polygon492" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.11"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,20.301 93.537,20.86 93.537,22.041 92.979,22.599 "  id="polygon493" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.12"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="20.858"  height="1.183" x="86.338997" id="connector3pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.13"/>
+                                                                                        <polygon fill="#b8af82" points="85.781,20.301 86.339,20.86 87.519,20.86 88.077,20.301 "  id="polygon494" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.14"/>
+                                                                                        <polygon fill="#80795b" points="87.519,22.041 87.519,20.86 88.077,20.301 88.077,22.599 "  id="polygon495" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.15"/>
+                                                                                        <polygon fill="#5e5b43" points="86.339,22.041 87.519,22.041 88.077,22.599 85.781,22.599 "  id="polygon496" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.16"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,20.301 86.339,20.86 86.339,22.041 85.781,22.599 "  id="polygon497" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.17"/>
+                                                                                        <rect fill="#8c8663" width="1.186" y="28.056"  height="1.184" x="93.537003" id="connector0pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.18"/>
+                                                                                        <polygon fill="#b8af82" points="92.979,27.5 93.537,28.057 94.719,28.057 95.278,27.5 "  id="polygon498" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.19"/>
+                                                                                        <polygon fill="#80795b" points="94.719,29.24 94.719,28.057 95.278,27.5 95.278,29.796 "  id="polygon499" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.20"/>
+                                                                                        <polygon fill="#5e5b43" points="93.537,29.24 94.719,29.24 95.278,29.796 92.979,29.796 "  id="polygon500" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.21"/>
+                                                                                        <polygon fill="#9a916c" points="92.979,27.5 93.537,28.057 93.537,29.24 92.979,29.796 "  id="polygon501" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.22"/>
+                                                                                        <rect fill="#8c8663" width="1.182" y="28.056"  height="1.184" x="86.338997" id="connector1pin" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.23"/>
+                                                                                        <polygon fill="#b8af82" points="85.781,27.5 86.339,28.057 87.519,28.057 88.077,27.5 "  id="polygon502" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.24"/>
+                                                                                        <polygon fill="#80795b" points="87.519,29.24 87.519,28.057 88.077,27.5 88.077,29.796 "  id="polygon503" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.25"/>
+                                                                                        <polygon fill="#5e5b43" points="86.339,29.24 87.519,29.24 88.077,29.796 85.781,29.796 "  id="polygon504" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.26"/>
+                                                                                        <polygon fill="#9a916c" points="85.781,27.5 86.339,28.057 86.339,29.24 85.781,29.796 "  id="polygon505" gorn="0.2.0.0.0.0.0.0.0.0.0.0.9.0.0.0.0.0.0.0.0.0.27"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(-0.75068145,0,0,-0.75068145,102.99897,337.88739)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g622" gorn="0.2.0.0.0.0.0.0.0.0.0.0.10.0.0.0.0.0.0.0.0.0">
+                                                                                        <rect fill="#333333" stroke-width="0.195132" width="5.9145646" y="61.686081"  height="2.4786894" ry="0.24786893" rx="0.19715215" x="93.621582" id="rect616" gorn="0.2.0.0.0.0.0.0.0.0.0.0.10.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <rect fill="#e9ddaf" stroke-width="0.0827629" width="1.3615805" y="63.290512"  height="1.936942" ry="0.19369419" rx="0.045386016" x="91.248428" id="rect618" gorn="0.2.0.0.0.0.0.0.0.0.0.0.10.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <rect fill="#e9ddaf" stroke-width="0.0827629" width="1.3615805" y="63.290512"  height="1.936942" ry="0.19369419" rx="0.045386016" x="100.54774" id="rect619" gorn="0.2.0.0.0.0.0.0.0.0.0.0.10.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <path fill="#f4eed7" stroke-width="0.15658"  id="rect615" gorn="0.2.0.0.0.0.0.0.0.0.0.0.10.0.0.0.0.0.0.0.0.0.3" d="m 90.687488,63.72686 v 5.916434 h 1.800407 v 0.589628 h 8.228435 v -0.589628 h 1.80041 V 63.72686 Z"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(2.072,0,0,2.072,-31.537866,8.006009)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  style="display:inline" id="g50780" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0">
+                                                                                        <rect fill="#00a63d" stroke-width="0.298968" fill-opacity="1" width="20" y="101.36913"  style="display:inline;" height="27" x="27.867144" id="rect839-0" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <g  transform="matrix(-0.60934411,2.3494373e-6,-1.5420839e-6,-0.92836444,47.01305,139.87471)">
+                                                                                            <g >
+                                                                                                <g >
+                                                                                                    <g >
+                                                                                                        <g >
+                                                                                                            <g >
+                                                                                                                <g >
+                                                                                                                    <g >
+                                                                                                                        <g >
+                                                                                                                            <g fill="#d7d9d2" stroke-width="1.00063" fill-opacity="1"  style="display:inline;stroke-miterlimit:4;stroke-dasharray:none" id="g1508" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0">
+                                                                                                                                <path fill="#cccccc" stroke-width="1.00063" fill-opacity="1"  class="st12" style="display:inline;stroke-miterlimit:4;stroke-dasharray:none" id="rect1506" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.0.0.0.0" d="m 30.59977,13.470656 -31.18075329,2.26e-4 -6.815e-5,26.928712 23.39219244,5.9e-5 1.3e-5,-5.112122 7.78856,1.9e-5 z"/>
+                                                                                                                            </g>
+                                                                                                                        </g>
+                                                                                                                    </g>
+                                                                                                                </g>
+                                                                                                            </g>
+                                                                                                        </g>
+                                                                                                    </g>
+                                                                                                </g>
+                                                                                            </g>
+                                                                                        </g>
+                                                                                        <g  transform="matrix(-0.53578193,0,0,-0.61465308,42.417864,129.47284)">
+                                                                                            <g >
+                                                                                                <g >
+                                                                                                    <g >
+                                                                                                        <g >
+                                                                                                            <g >
+                                                                                                                <g >
+                                                                                                                    <g >
+                                                                                                                        <g >
+                                                                                                                            <g  style="display:inline" id="g10705" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0">
+                                                                                                                                <g  transform="translate(-0.01497309,0.0021753)">
+                                                                                                                                    <g >
+                                                                                                                                        <g >
+                                                                                                                                            <g >
+                                                                                                                                                <g >
+                                                                                                                                                    <g >
+                                                                                                                                                        <g >
+                                                                                                                                                            <g >
+                                                                                                                                                                <g >
+                                                                                                                                                                    <g  style="display:none" id="g10673" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0">
+                                                                                                                                                                        <polyline fill="none" stroke-width="0.5" points="19.618,37.177 18.874,37.177        18.874,44.146 19.618,44.146      "  style="stroke-miterlimit:10" stroke="#ffffff" stroke-miterlimit="10" id="polyline10667" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                                                                                                        <polyline fill="none" stroke-width="0.5" points="25.819,39.705 25.815,37.177        25.258,37.177      "  style="stroke-miterlimit:10" stroke="#ffffff" stroke-miterlimit="10" id="polyline10669" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                                                                                                        <polyline fill="none" stroke-width="0.5" points="25.258,44.146 25.815,44.146        25.811,41.484      "  style="stroke-miterlimit:10" stroke="#ffffff" stroke-miterlimit="10" id="polyline10671" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                                                                                                    </g>
+                                                                                                                                                                </g>
+                                                                                                                                                            </g>
+                                                                                                                                                        </g>
+                                                                                                                                                    </g>
+                                                                                                                                                </g>
+                                                                                                                                            </g>
+                                                                                                                                        </g>
+                                                                                                                                    </g>
+                                                                                                                                </g>
+                                                                                                                                <rect fill="#c9c9c9" stroke-width="0.841262" width="4.5700002" y="38.157108"  height="5.0149097" x="20.046526" id="rect10675" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                                                                <rect fill="#c9c9c9" stroke-width="0.931533" width="6.0256801" y="39.851002"  height="1.516" x="19.318686" id="rect10677" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                                                                <g  transform="translate(-0.24647355)">
+                                                                                                                                    <g >
+                                                                                                                                        <g >
+                                                                                                                                            <g >
+                                                                                                                                                <g >
+                                                                                                                                                    <g >
+                                                                                                                                                        <g >
+                                                                                                                                                            <g >
+                                                                                                                                                                <g >
+                                                                                                                                                                    <g  id="g10703" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0">
+                                                                                                                                                                        <rect fill="#f7efd8" stroke-width="1.22034" width="4.5700231" y="38.484051"  height="4.3550801" x="20.292988" id="rect10679" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                                                                                                        <ellipse  style="opacity:0.2;fill:#040000" cy="40.692875" ry="2.158" rx="2.214" id="ellipse10683" cx="22.578001" enable-background="new    " gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                                                                                                        <g  transform="translate(-0.16100001)">
+                                                                                                                                                                            <g >
+                                                                                                                                                                                <g >
+                                                                                                                                                                                    <g >
+                                                                                                                                                                                        <g >
+                                                                                                                                                                                            <g >
+                                                                                                                                                                                                <g >
+                                                                                                                                                                                                    <g >
+                                                                                                                                                                                                        <g >
+                                                                                                                                                                                                            <g  id="g10693" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0">
+                                                                                                                                                                                                                <ellipse  style="fill:#dfc799" cy="40.648998" ry="1.9299999" rx="1.9809999" id="ellipse10685" cx="22.739" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                                                                                                                                                <g  style="opacity:0.05" id="g10689" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.1">
+                                                                                                                                                                                                                    <path  style="fill:#040000" id="path10687" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.1.0" d="m 22.739,39.094 c 0.88,0 1.597,0.698 1.597,1.556 0,0.858 -0.716,1.556 -1.597,1.556 -0.881,0 -1.595,-0.698 -1.595,-1.556 0,-0.858 0.716,-1.556 1.595,-1.556 m 0,-0.376 c -1.095,0 -1.981,0.864 -1.981,1.932 0,1.067 0.886,1.931 1.981,1.931 1.095,0 1.981,-0.864 1.981,-1.931 0.002,-1.068 -0.886,-1.932 -1.981,-1.932 z"/>
+                                                                                                                                                                                                                </g>
+                                                                                                                                                                                                                <ellipse fill="none" stroke-width="0.4815"  style="stroke-miterlimit:10" cy="40.648998" stroke="#ffffff" stroke-miterlimit="10" ry="1.9299999" rx="1.9809999" id="ellipse10691" cx="22.739" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                                                                                                                                            </g>
+                                                                                                                                                                                                        </g>
+                                                                                                                                                                                                    </g>
+                                                                                                                                                                                                </g>
+                                                                                                                                                                                            </g>
+                                                                                                                                                                                        </g>
+                                                                                                                                                                                    </g>
+                                                                                                                                                                                </g>
+                                                                                                                                                                            </g>
+                                                                                                                                                                        </g>
+                                                                                                                                                                        <g  transform="translate(-0.16100115)">
+                                                                                                                                                                            <g >
+                                                                                                                                                                                <g >
+                                                                                                                                                                                    <g >
+                                                                                                                                                                                        <g >
+                                                                                                                                                                                            <g >
+                                                                                                                                                                                                <g >
+                                                                                                                                                                                                    <g >
+                                                                                                                                                                                                        <g >
+                                                                                                                                                                                                            <g  id="g10699" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0">
+                                                                                                                                                                                                                <ellipse  style="fill:#f8da91" cy="40.647999" ry="0.51899999" rx="0.53200001" id="ellipse10695" cx="22.739" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                                                                                                                                                <path  style="fill:#bf9d4e" id="path10697" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.1" d="m 22.739,40.169 c 0.272,0 0.493,0.215 0.493,0.48 0,0.265 -0.221,0.479 -0.493,0.479 -0.272,0 -0.491,-0.214 -0.491,-0.479 0,-0.265 0.22,-0.48 0.491,-0.48 m 0,-0.077 c -0.316,0 -0.572,0.25 -0.572,0.558 0,0.308 0.256,0.557 0.572,0.557 0.316,0 0.572,-0.249 0.572,-0.557 0.001,-0.308 -0.256,-0.558 -0.572,-0.558 z"/>
+                                                                                                                                                                                                            </g>
+                                                                                                                                                                                                        </g>
+                                                                                                                                                                                                    </g>
+                                                                                                                                                                                                </g>
+                                                                                                                                                                                            </g>
+                                                                                                                                                                                        </g>
+                                                                                                                                                                                    </g>
+                                                                                                                                                                                </g>
+                                                                                                                                                                            </g>
+                                                                                                                                                                        </g>
+                                                                                                                                                                        <ellipse  style="fill:#ffffff" cy="40.497002" ry="0.197" rx="0.20200001" id="ellipse10701" cx="22.774" gorn="0.2.0.0.0.0.0.0.0.0.0.0.11.0.0.0.0.0.0.0.0.0.2.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0.4"/>
+                                                                                                                                                                    </g>
+                                                                                                                                                                </g>
+                                                                                                                                                            </g>
+                                                                                                                                                        </g>
+                                                                                                                                                    </g>
+                                                                                                                                                </g>
+                                                                                                                                            </g>
+                                                                                                                                        </g>
+                                                                                                                                    </g>
+                                                                                                                                </g>
+                                                                                                                            </g>
+                                                                                                                        </g>
+                                                                                                                    </g>
+                                                                                                                </g>
+                                                                                                            </g>
+                                                                                                        </g>
+                                                                                                    </g>
+                                                                                                </g>
+                                                                                            </g>
+                                                                                        </g>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(0.89120686,0,0,1.1002631,-48.370855,89.118017)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g663" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0">
+                                                                                        <g  transform="translate(-0.18708867,6.3610147)">
+                                                                                            <g >
+                                                                                                <g >
+                                                                                                    <g >
+                                                                                                        <g >
+                                                                                                            <g >
+                                                                                                                <g >
+                                                                                                                    <g >
+                                                                                                                        <g >
+                                                                                                                            <g  id="g664" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0">
+                                                                                                                                <g  transform="translate(2.6235741,-10.959061)">
+                                                                                                                                    <g >
+                                                                                                                                        <g >
+                                                                                                                                            <g >
+                                                                                                                                                <g >
+                                                                                                                                                    <g >
+                                                                                                                                                        <g >
+                                                                                                                                                            <g >
+                                                                                                                                                                <g >
+                                                                                                                                                                    <g  id="g659" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0">
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="87.334457" id="rect623" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="88.23632" id="rect624" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="89.138184" id="rect626" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="90.040047" id="rect627" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.3"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="90.94191" id="rect628" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.4"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="91.843773" id="rect631" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.5"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="92.745636" id="rect632" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.6"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="93.647499" id="rect634" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.7"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="94.549362" id="rect635" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="95.451225" id="rect636" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.9"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="96.353088" id="rect638" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.10"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="97.254951" id="rect639" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.11"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="98.156815" id="rect640" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.12"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="99.058678" id="rect642" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.13"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="99.960541" id="rect643" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.14"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="100.8624" id="rect644" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.15"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="101.76427" id="rect645" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.16"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="102.66613" id="rect646" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.17"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="103.568" id="rect647" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.18"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="104.46986" id="rect648" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.19"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="105.37172" id="rect649" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.20"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="106.27357" id="rect650" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.21"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="107.17545" id="rect658" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.22"/>
+                                                                                                                                                                        <rect fill="#999999" stroke-width="0.194036" width="0.3018631" y="69.736046"  height="4.770761" x="108.07731" id="rect659" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.23"/>
+                                                                                                                                                                    </g>
+                                                                                                                                                                </g>
+                                                                                                                                                            </g>
+                                                                                                                                                        </g>
+                                                                                                                                                    </g>
+                                                                                                                                                </g>
+                                                                                                                                            </g>
+                                                                                                                                        </g>
+                                                                                                                                    </g>
+                                                                                                                                </g>
+                                                                                                                                <rect fill="#cccccc" stroke-width="0.192885" width="34.636856" y="56.790764"  height="5.2452674" x="83.161957" id="rect622" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                                                                <rect fill="#e6e6e6" stroke-width="0.178382" width="30.800396" y="56.9911"  height="5.0449305" x="85.080193" id="rect661" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                                                                <rect fill="#333333" stroke-width="0.0987637" width="35.430607" y="55.914413"  height="1.3443954" x="82.765083" id="rect662" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.3"/>
+                                                                                                                                <rect fill="#e6e6e6" stroke-width="0.153576" width="34.637001" y="58.710892"  height="3.3251388" x="83.161888" id="rect663" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.4"/>
+                                                                                                                                <rect fill="#e6e6e6" stroke-width="0.150885" width="32.454189" y="58.495358"  height="3.4254766" x="84.253296" id="rect665" gorn="0.2.0.0.0.0.0.0.0.0.0.0.12.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.5"/>
+                                                                                                                            </g>
+                                                                                                                        </g>
+                                                                                                                    </g>
+                                                                                                                </g>
+                                                                                                            </g>
+                                                                                                        </g>
+                                                                                                    </g>
+                                                                                                </g>
+                                                                                            </g>
+                                                                                        </g>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <path fill="#1a1a1a" stroke-width="0.264583"  id="path670" gorn="0.2.0.0.0.0.0.0.0.0.0.0.13" d="m 48.743137,188.89693 c 1.686721,-3.14193 0,0 0,0 z"/>
+                                                <g  transform="scale(-1)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <circle fill="none" stroke-width="2.77443" r="4.5333848"  style="fill:#f2f2f2;fill-opacity:1" cy="-164.54144" stroke="#9a916c" id="circle673" cx="-63.793221" gorn="0.2.0.0.0.0.0.0.0.0.0.0.14.0.0.0.0.0.0.0.0.0"/>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="scale(-1)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <circle fill="none" stroke-width="2.77443" r="4.5333848"  style="fill:#f2f2f2;fill-opacity:1" cy="-164.54144" stroke="#9a916c" id="circle674" cx="-18.22204" gorn="0.2.0.0.0.0.0.0.0.0.0.0.15.0.0.0.0.0.0.0.0.0"/>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(-0.75068145,0,0,-0.75068145,118.72456,337.88739)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g679" gorn="0.2.0.0.0.0.0.0.0.0.0.0.16.0.0.0.0.0.0.0.0.0">
+                                                                                        <rect fill="#333333" stroke-width="0.195132" width="5.9145646" y="61.686081"  height="2.4786894" ry="0.24786893" rx="0.19715215" x="95.759109" id="rect677" gorn="0.2.0.0.0.0.0.0.0.0.0.0.16.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <rect fill="#e9ddaf" stroke-width="0.0827629" width="1.3615805" y="63.290512"  height="1.936942" ry="0.19369419" rx="0.045386016" x="93.385956" id="rect678" gorn="0.2.0.0.0.0.0.0.0.0.0.0.16.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <rect fill="#e9ddaf" stroke-width="0.0827629" width="1.3615805" y="63.290512"  height="1.936942" ry="0.19369419" rx="0.045386016" x="102.68526" id="rect679" gorn="0.2.0.0.0.0.0.0.0.0.0.0.16.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <path fill="#f4eed7" stroke-width="0.15658"  id="path679" gorn="0.2.0.0.0.0.0.0.0.0.0.0.16.0.0.0.0.0.0.0.0.0.3" d="m 92.825018,63.72686 v 5.916434 h 1.800407 v 0.589628 h 8.228435 v -0.589628 h 1.80041 V 63.72686 Z"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(0.02462432,0,0,-0.02214498,40.110662,314.67501)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  style="display:inline;image-rendering:pixelated" id="Realtek2" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0">
+                                                                                        <path  style="fill:#ffffff" id="path32777" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0.0" d="m 448.013,1454.799 c -0.381,-0.288 -0.674,-9.238 -0.674,-19.736 v -19.053 h 5.771 5.781 v -15.313 -15.4 l 12.52,-11.841 12.51,-11.841 V 1351.4 c 0,-8.945 0.19,-10.391 1.929,-11.924 1.826,-1.641 1.924,-2.983 1.924,-33.887 v -32.158 l 6.06,0.293 5.972,0.278 0.288,14.736 0.293,14.634 h 3.755 3.848 v -6.738 -6.743 h 4.336 4.326 v -8.174 -8.184 h 11.069 11.074 l 0.195,19.351 0.288,19.346 7.7,-8.755 c 4.238,-4.819 7.896,-8.765 8.184,-8.765 0.283,0 4.048,3.945 8.184,8.662 l 7.705,8.76 0.479,-19.058 0.483,-19.072 22.432,-0.278 22.339,-0.19 v 6.25 6.26 h -14.927 -14.922 v 18.291 18.296 h 14.922 14.927 v 11.069 11.064 h 5.288 5.298 v 8.677 8.564 l 12.52,12.222 12.51,12.222 v 14.727 14.834 h 5.288 5.308 v 19.727 19.736 h -6.748 -6.733 v -5.781 -5.771 h -3.853 -3.857 v -6.25 -6.26 h -2.886 c -2.793,0 -2.793,0.098 -3.076,6.05 l -0.288,5.977 -4.048,0.293 -4.038,0.288 -0.298,5.483 -0.278,5.498 -6.455,0.278 -6.548,0.293 v -19.834 -19.727 h 5.298 5.298 v -9.824 l -0.103,-9.917 -12.417,-13.755 -12.52,-13.774 v -11.938 -12.036 H 588.67 577.791 l -11.079,-12.51 c -6.055,-6.841 -11.265,-12.422 -11.548,-12.422 -0.288,0 -5.488,5.679 -11.548,12.524 l -10.977,12.407 H 521.76 510.876 v 12.134 12.031 l -12.515,13.862 -12.51,13.765 v 9.727 9.727 h 5.771 5.781 l -0.2,19.526 -0.283,19.463 -6.45,0.278 -6.548,0.293 v -5.879 -5.771 h -4.331 -4.326 v -6.25 -6.26 h -3.374 -3.374 v 6.26 6.25 h -3.848 -3.857 v 5.771 5.781 h -6.06 c -3.375,0 -6.451,-0.293 -6.739,-0.674 z"/>
+                                                                                        <path  style="fill:#ffffff" id="path32774" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0.1" d="m 530.615,1399.731 c -3.95,-1.719 -5.781,-4.897 -5.781,-9.912 0,-4.429 0.288,-5.103 3.657,-7.988 l 3.564,-3.086 v -12.71 -12.593 h 23.105 23.105 v 12.505 12.612 l 3.857,3.652 c 3.267,3.086 3.848,4.238 3.848,7.607 0,7.412 -7.705,12.607 -14.634,9.912 -3.945,-1.528 -6.738,-6.45 -6.162,-10.967 0.381,-3.848 3.75,-8.374 6.06,-8.374 0.967,0 1.255,-2.314 1.255,-9.639 v -9.614 H 555.16 537.831 v 9.614 c 0,7.324 0.293,9.639 1.255,9.639 0.771,0 2.314,1.152 3.657,2.495 3.364,3.564 3.276,10.879 -0.19,14.443 -2.694,2.697 -8.573,3.849 -11.938,2.404 z"/>
+                                                                                        <path  style="fill:#ffffff" id="path32771" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0.2" d="m 436.362,1325.805 -11.167,-12.319 v -15.122 -15.205 h 4.336 4.326 v 13.003 12.983 l 9.248,10.117 9.233,10.098 h 15.786 15.796 v 4.341 4.336 h -18.29 -18.198 z"/>
+                                                                                        <path  style="fill:#ffffff" id="path32768" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0.3" d="m 621.587,1333.701 v -4.341 h 15.796 15.786 l 9.243,-10.298 9.238,-10.288 v -12.813 -12.803 h 4.336 4.326 v 15.205 l -0.093,15.122 -11.074,12.319 -11.069,12.231 H 639.79 621.587 Z"/>
+                                                                                        <path  style="fill:#ffffff" id="path32765" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0.4" d="m 457.446,1322.919 c -0.488,-0.479 -5.01,-5.2 -9.814,-10.498 l -8.955,-9.819 v -14.541 -14.526 h 4.326 4.336 v 11.45 11.367 l 7.793,8.848 7.896,8.765 h 10.503 10.488 l -0.288,4.629 -0.293,4.517 -12.52,0.293 c -6.919,0.096 -12.9,-0.094 -13.472,-0.485 z"/>
+                                                                                        <path  style="fill:#ffffff" id="path32762" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0.5" d="m 622.271,1322.919 c -0.391,-0.288 -0.684,-2.505 -0.684,-4.819 v -4.136 h 10.4 10.303 l 7.983,-8.857 7.9,-8.945 v -11.27 -11.357 h 4.331 4.336 v 14.434 14.536 l -9.727,10.498 -9.624,10.586 H 635.16 c -6.732,-10e-4 -12.611,-0.279 -12.889,-0.67 z"/>
+                                                                                        <path  style="fill:#ffffff" id="path32759" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0.6" d="m 458.599,1299.911 -6.543,-7.324 0.283,-14.053 0.298,-14.155 h 3.359 3.374 l 0.479,11.841 0.483,11.748 4.146,4.81 4.038,4.727 7.51,0.283 7.412,0.298 v 4.326 4.331 l -9.136,0.298 -9.253,0.273 z"/>
+                                                                                        <path  style="fill:#ffffff" id="path32756" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0.7" d="m 621.978,1305.869 c -0.288,-0.762 -0.391,-2.773 -0.19,-4.614 l 0.283,-3.169 7.412,-0.298 7.319,-0.283 4.429,-5.098 4.429,-5.2 v -11.748 -11.65 l 3.662,0.298 3.555,0.273 0.293,14.155 0.288,14.053 -6.548,7.324 -6.543,7.31 h -8.96 c -6.734,-10e-4 -9.048,-0.279 -9.429,-1.353 z"/>
+                                                                                        <path  style="fill:#ffffff" id="path32753" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0.8" d="m 470.156,1289.13 -2.603,-2.695 v -16.074 -16.079 h 3.857 3.853 v 12.803 c 0,14.15 0.664,16.074 6.06,16.074 2.407,0 2.598,0.293 2.598,4.326 v 4.331 h -5.581 c -4.917,0 -5.972,-0.371 -8.184,-2.686 z"/>
+                                                                                        <path  style="fill:#ffffff" id="path32750" gorn="0.2.0.0.0.0.0.0.0.0.0.0.17.0.0.0.0.0.0.0.0.0.9" d="m 621.587,1287.485 c 0,-4.146 0.103,-4.326 2.695,-4.326 5.2,0 5.972,-2.119 5.972,-16.167 v -12.71 h 3.853 3.848 v 15.786 c 0,15.596 0,15.879 -2.495,18.774 -2.222,2.695 -2.993,2.974 -8.184,2.974 h -5.688 v -4.331 z"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="translate(-17.749823)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g3242" gorn="0.2.0.0.0.0.0.0.0.0.0.0.18.0.0.0.0.0.0.0.0.0">
+                                                                                        <rect fill="#e6e6e6" stroke-width="0.226685" width="15.926799" y="173.63535"  height="15.755087" x="77.12767" id="rect663-5" gorn="0.2.0.0.0.0.0.0.0.0.0.0.18.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <rect fill="#1a1a1a" stroke-width="0.0325911" width="1.5588361" y="176.28215"  height="3.3273821" x="78.258865" id="rect671" gorn="0.2.0.0.0.0.0.0.0.0.0.0.18.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <rect fill="#1a1a1a" stroke-width="0.0325911" width="1.5588361" y="183.32549"  height="3.3273821" x="78.258865" id="rect673" gorn="0.2.0.0.0.0.0.0.0.0.0.0.18.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <g  transform="matrix(0,-0.01314497,0.01763817,0,73.655765,184.28591)">
+                                                                                            <g >
+                                                                                                <g >
+                                                                                                    <g >
+                                                                                                        <g >
+                                                                                                            <g >
+                                                                                                                <g >
+                                                                                                                    <g >
+                                                                                                                        <g >
+                                                                                                                            <path clip-path="url(#clipPath8)"  style="fill:#000000" id="path1-8" gorn="0.2.0.0.0.0.0.0.0.0.0.0.18.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0" d="m 484.9949,620.22826 c -34.98945,-0.25892 -41.59635,-0.0757 -46.29101,1.28906 -6.20611,1.80417 -12.5587,6.95488 -15.35352,12.44531 -1.01247,1.98899 -8.05132,34.54692 -15.9043,73.56641 -7.74843,38.5 -20.17358,100.11956 -27.61133,136.93164 -7.43774,36.81209 -13.51405,68.98709 -13.50195,71.5 0.0121,2.51292 0.84217,6.3734 1.84375,8.57812 2.14882,4.73005 8.04908,10.21538 11.90235,11.06446 1.50242,0.33106 3.18242,0.71857 3.73242,0.86132 1.9322,0.50149 6.54687,-1.66282 8.01562,-3.75976 0.8164,-1.16558 1.48438,-4.00739 1.48438,-6.31445 0,-3.6526 -0.5099,-4.62505 -3.94141,-7.52735 l -3.94141,-3.33398 6.19141,-30.5 2.16016,-10.64063 -0.0293,-0.006 14.32813,-70.59375 v -0.002 -0.002 c 3.42776,-17.35043 8.10125,-40.81544 13.23242,-66.41016 12.60708,-62.8852 19.51461,-95.28935 20.5332,-96.30859 1.31688,-1.31771 6.98998,-1.57691 39.90625,-1.82032 l 38.36914,-0.2832 2.48047,2.2832 c 2.28921,2.1086 3.90955,9.53054 21.12695,96.78321 7.22823,36.63051 13.50535,68.7658 16.58594,84.83594 l 6.42773,31.66406 h 0.0703 l 3.7539,18.84375 0.20508,1.00976 h -0.004 l 2.12109,10.64649 6.07617,30.5 -3.82617,3.59765 c -3.22735,3.03352 -3.82617,4.23686 -3.82617,7.69336 0,5.94009 3.27886,9.46973 8.72851,9.39453 2.2684,-0.0313 5.44004,-0.73838 7.04883,-1.57031 6.38011,-3.29929 11.2017,-11.40647 11.2168,-18.86133 0.003,-1.51057 -2.45722,-15.01057 -5.4668,-30 -3.00958,-14.98943 -7.49968,-37.6039 -9.97851,-50.2539 -2.47885,-12.65 -8.79488,-44.375 -14.03516,-70.5 -5.24028,-26.125 -12.93817,-65.05 -17.10547,-86.5 -4.1673,-21.45 -8.36699,-40.8 -9.33398,-43 -2.5624,-5.82973 -6.42074,-9.955 -11.81836,-12.63672 -4.73186,-2.35095 -4.96637,-2.36357 -45.57227,-2.66406 z"/>
+                                                                                                                        </g>
+                                                                                                                    </g>
+                                                                                                                </g>
+                                                                                                            </g>
+                                                                                                        </g>
+                                                                                                    </g>
+                                                                                                </g>
+                                                                                            </g>
+                                                                                        </g>
+                                                                                        <g  transform="matrix(0,-0.01314497,0.01763817,0,73.655765,191.32925)">
+                                                                                            <g >
+                                                                                                <g >
+                                                                                                    <g >
+                                                                                                        <g >
+                                                                                                            <g >
+                                                                                                                <g >
+                                                                                                                    <g >
+                                                                                                                        <g >
+                                                                                                                            <path clip-path="url(#clipPath8)"  style="fill:#000000" id="path3242" gorn="0.2.0.0.0.0.0.0.0.0.0.0.18.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0" d="m 484.9949,620.22826 c -34.98945,-0.25892 -41.59635,-0.0757 -46.29101,1.28906 -6.20611,1.80417 -12.5587,6.95488 -15.35352,12.44531 -1.01247,1.98899 -8.05132,34.54692 -15.9043,73.56641 -7.74843,38.5 -20.17358,100.11956 -27.61133,136.93164 -7.43774,36.81209 -13.51405,68.98709 -13.50195,71.5 0.0121,2.51292 0.84217,6.3734 1.84375,8.57812 2.14882,4.73005 8.04908,10.21538 11.90235,11.06446 1.50242,0.33106 3.18242,0.71857 3.73242,0.86132 1.9322,0.50149 6.54687,-1.66282 8.01562,-3.75976 0.8164,-1.16558 1.48438,-4.00739 1.48438,-6.31445 0,-3.6526 -0.5099,-4.62505 -3.94141,-7.52735 l -3.94141,-3.33398 6.19141,-30.5 2.16016,-10.64063 -0.0293,-0.006 14.32813,-70.59375 v -0.002 -0.002 c 3.42776,-17.35043 8.10125,-40.81544 13.23242,-66.41016 12.60708,-62.8852 19.51461,-95.28935 20.5332,-96.30859 1.31688,-1.31771 6.98998,-1.57691 39.90625,-1.82032 l 38.36914,-0.2832 2.48047,2.2832 c 2.28921,2.1086 3.90955,9.53054 21.12695,96.78321 7.22823,36.63051 13.50535,68.7658 16.58594,84.83594 l 6.42773,31.66406 h 0.0703 l 3.7539,18.84375 0.20508,1.00976 h -0.004 l 2.12109,10.64649 6.07617,30.5 -3.82617,3.59765 c -3.22735,3.03352 -3.82617,4.23686 -3.82617,7.69336 0,5.94009 3.27886,9.46973 8.72851,9.39453 2.2684,-0.0313 5.44004,-0.73838 7.04883,-1.57031 6.38011,-3.29929 11.2017,-11.40647 11.2168,-18.86133 0.003,-1.51057 -2.45722,-15.01057 -5.4668,-30 -3.00958,-14.98943 -7.49968,-37.6039 -9.97851,-50.2539 -2.47885,-12.65 -8.79488,-44.375 -14.03516,-70.5 -5.24028,-26.125 -12.93817,-65.05 -17.10547,-86.5 -4.1673,-21.45 -8.36699,-40.8 -9.33398,-43 -2.5624,-5.82973 -6.42074,-9.955 -11.81836,-12.63672 -4.73186,-2.35095 -4.96637,-2.36357 -45.57227,-2.66406 z"/>
+                                                                                                                        </g>
+                                                                                                                    </g>
+                                                                                                                </g>
+                                                                                                            </g>
+                                                                                                        </g>
+                                                                                                    </g>
+                                                                                                </g>
+                                                                                            </g>
+                                                                                        </g>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="translate(-17.749823,21.330985)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="g3245" gorn="0.2.0.0.0.0.0.0.0.0.0.0.19.0.0.0.0.0.0.0.0.0">
+                                                                                        <rect fill="#e6e6e6" stroke-width="0.226685" width="15.926799" y="173.63535"  height="15.755087" x="77.12767" id="rect3242" gorn="0.2.0.0.0.0.0.0.0.0.0.0.19.0.0.0.0.0.0.0.0.0.0"/>
+                                                                                        <rect fill="#1a1a1a" stroke-width="0.0325911" width="1.5588361" y="176.28215"  height="3.3273821" x="78.258865" id="rect3243" gorn="0.2.0.0.0.0.0.0.0.0.0.0.19.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <rect fill="#1a1a1a" stroke-width="0.0325911" width="1.5588361" y="183.32549"  height="3.3273821" x="78.258865" id="rect3244" gorn="0.2.0.0.0.0.0.0.0.0.0.0.19.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                        <g  transform="matrix(0,-0.01314497,0.01763817,0,73.655765,184.28591)">
+                                                                                            <g >
+                                                                                                <g >
+                                                                                                    <g >
+                                                                                                        <g >
+                                                                                                            <g >
+                                                                                                                <g >
+                                                                                                                    <g >
+                                                                                                                        <g >
+                                                                                                                            <path clip-path="url(#clipPath8)"  style="fill:#000000" id="path3244" gorn="0.2.0.0.0.0.0.0.0.0.0.0.19.0.0.0.0.0.0.0.0.0.3.0.0.0.0.0.0.0.0.0" d="m 484.9949,620.22826 c -34.98945,-0.25892 -41.59635,-0.0757 -46.29101,1.28906 -6.20611,1.80417 -12.5587,6.95488 -15.35352,12.44531 -1.01247,1.98899 -8.05132,34.54692 -15.9043,73.56641 -7.74843,38.5 -20.17358,100.11956 -27.61133,136.93164 -7.43774,36.81209 -13.51405,68.98709 -13.50195,71.5 0.0121,2.51292 0.84217,6.3734 1.84375,8.57812 2.14882,4.73005 8.04908,10.21538 11.90235,11.06446 1.50242,0.33106 3.18242,0.71857 3.73242,0.86132 1.9322,0.50149 6.54687,-1.66282 8.01562,-3.75976 0.8164,-1.16558 1.48438,-4.00739 1.48438,-6.31445 0,-3.6526 -0.5099,-4.62505 -3.94141,-7.52735 l -3.94141,-3.33398 6.19141,-30.5 2.16016,-10.64063 -0.0293,-0.006 14.32813,-70.59375 v -0.002 -0.002 c 3.42776,-17.35043 8.10125,-40.81544 13.23242,-66.41016 12.60708,-62.8852 19.51461,-95.28935 20.5332,-96.30859 1.31688,-1.31771 6.98998,-1.57691 39.90625,-1.82032 l 38.36914,-0.2832 2.48047,2.2832 c 2.28921,2.1086 3.90955,9.53054 21.12695,96.78321 7.22823,36.63051 13.50535,68.7658 16.58594,84.83594 l 6.42773,31.66406 h 0.0703 l 3.7539,18.84375 0.20508,1.00976 h -0.004 l 2.12109,10.64649 6.07617,30.5 -3.82617,3.59765 c -3.22735,3.03352 -3.82617,4.23686 -3.82617,7.69336 0,5.94009 3.27886,9.46973 8.72851,9.39453 2.2684,-0.0313 5.44004,-0.73838 7.04883,-1.57031 6.38011,-3.29929 11.2017,-11.40647 11.2168,-18.86133 0.003,-1.51057 -2.45722,-15.01057 -5.4668,-30 -3.00958,-14.98943 -7.49968,-37.6039 -9.97851,-50.2539 -2.47885,-12.65 -8.79488,-44.375 -14.03516,-70.5 -5.24028,-26.125 -12.93817,-65.05 -17.10547,-86.5 -4.1673,-21.45 -8.36699,-40.8 -9.33398,-43 -2.5624,-5.82973 -6.42074,-9.955 -11.81836,-12.63672 -4.73186,-2.35095 -4.96637,-2.36357 -45.57227,-2.66406 z"/>
+                                                                                                                        </g>
+                                                                                                                    </g>
+                                                                                                                </g>
+                                                                                                            </g>
+                                                                                                        </g>
+                                                                                                    </g>
+                                                                                                </g>
+                                                                                            </g>
+                                                                                        </g>
+                                                                                        <g  transform="matrix(0,-0.01314497,0.01763817,0,73.655765,191.32925)">
+                                                                                            <g >
+                                                                                                <g >
+                                                                                                    <g >
+                                                                                                        <g >
+                                                                                                            <g >
+                                                                                                                <g >
+                                                                                                                    <g >
+                                                                                                                        <g >
+                                                                                                                            <path clip-path="url(#clipPath8)"  style="fill:#000000" id="path3245" gorn="0.2.0.0.0.0.0.0.0.0.0.0.19.0.0.0.0.0.0.0.0.0.4.0.0.0.0.0.0.0.0.0" d="m 484.9949,620.22826 c -34.98945,-0.25892 -41.59635,-0.0757 -46.29101,1.28906 -6.20611,1.80417 -12.5587,6.95488 -15.35352,12.44531 -1.01247,1.98899 -8.05132,34.54692 -15.9043,73.56641 -7.74843,38.5 -20.17358,100.11956 -27.61133,136.93164 -7.43774,36.81209 -13.51405,68.98709 -13.50195,71.5 0.0121,2.51292 0.84217,6.3734 1.84375,8.57812 2.14882,4.73005 8.04908,10.21538 11.90235,11.06446 1.50242,0.33106 3.18242,0.71857 3.73242,0.86132 1.9322,0.50149 6.54687,-1.66282 8.01562,-3.75976 0.8164,-1.16558 1.48438,-4.00739 1.48438,-6.31445 0,-3.6526 -0.5099,-4.62505 -3.94141,-7.52735 l -3.94141,-3.33398 6.19141,-30.5 2.16016,-10.64063 -0.0293,-0.006 14.32813,-70.59375 v -0.002 -0.002 c 3.42776,-17.35043 8.10125,-40.81544 13.23242,-66.41016 12.60708,-62.8852 19.51461,-95.28935 20.5332,-96.30859 1.31688,-1.31771 6.98998,-1.57691 39.90625,-1.82032 l 38.36914,-0.2832 2.48047,2.2832 c 2.28921,2.1086 3.90955,9.53054 21.12695,96.78321 7.22823,36.63051 13.50535,68.7658 16.58594,84.83594 l 6.42773,31.66406 h 0.0703 l 3.7539,18.84375 0.20508,1.00976 h -0.004 l 2.12109,10.64649 6.07617,30.5 -3.82617,3.59765 c -3.22735,3.03352 -3.82617,4.23686 -3.82617,7.69336 0,5.94009 3.27886,9.46973 8.72851,9.39453 2.2684,-0.0313 5.44004,-0.73838 7.04883,-1.57031 6.38011,-3.29929 11.2017,-11.40647 11.2168,-18.86133 0.003,-1.51057 -2.45722,-15.01057 -5.4668,-30 -3.00958,-14.98943 -7.49968,-37.6039 -9.97851,-50.2539 -2.47885,-12.65 -8.79488,-44.375 -14.03516,-70.5 -5.24028,-26.125 -12.93817,-65.05 -17.10547,-86.5 -4.1673,-21.45 -8.36699,-40.8 -9.33398,-43 -2.5624,-5.82973 -6.42074,-9.955 -11.81836,-12.63672 -4.73186,-2.35095 -4.96637,-2.36357 -45.57227,-2.66406 z"/>
+                                                                                                                        </g>
+                                                                                                                    </g>
+                                                                                                                </g>
+                                                                                                            </g>
+                                                                                                        </g>
+                                                                                                    </g>
+                                                                                                </g>
+                                                                                            </g>
+                                                                                        </g>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(0.60640807,0,0,0.75812784,68.981665,268.49723)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="led_blue" gorn="0.2.0.0.0.0.0.0.0.0.0.0.20.0.0.0.0.0.0.0.0.0">
+                                                                                        <path  style="fill:#dcdcdc" id="path7622-7" gorn="0.2.0.0.0.0.0.0.0.0.0.0.20.0.0.0.0.0.0.0.0.0.0" d="m 3.543,0.282 v 5.103 c 0,0.156 -0.127,0.283 -0.283,0.283 H 0.283 C 0.127,5.668 0,5.541 0,5.385 V 0.283 C 0,0.126 0.127,0 0.283,0 H 3.26 c 0.156,-0.001 0.283,0.126 0.283,0.282 z"/>
+                                                                                        <rect width="3.543" y="1.062"  style="fill:#0080ff;fill-opacity:1;filter:url(#filter1182)" height="3.543" x="0" id="rect7624-6" gorn="0.2.0.0.0.0.0.0.0.0.0.0.20.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <circle r="0.56699997"  style="fill:#0050a0;fill-opacity:1" cy="2.8329999" id="circle7626-1" cx="1.772" gorn="0.2.0.0.0.0.0.0.0.0.0.0.20.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                                <g  transform="matrix(0.60640807,0,0,0.75812784,68.981665,243.84324)">
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g  id="led_green" gorn="0.2.0.0.0.0.0.0.0.0.0.0.21.0.0.0.0.0.0.0.0.0">
+                                                                                        <path  style="fill:#dcdcdc" id="path7622-7-5" gorn="0.2.0.0.0.0.0.0.0.0.0.0.21.0.0.0.0.0.0.0.0.0.0" d="m 3.543,0.282 v 5.103 c 0,0.156 -0.127,0.283 -0.283,0.283 H 0.283 C 0.127,5.668 0,5.541 0,5.385 V 0.283 C 0,0.126 0.127,0 0.283,0 H 3.26 c 0.156,-0.001 0.283,0.126 0.283,0.282 z"/>
+                                                                                        <rect width="3.543" y="1.062"  style="fill:#00ff00;fill-opacity:1;filter:url(#filter1182-8)" height="3.543" x="0" id="rect7624-6-2" gorn="0.2.0.0.0.0.0.0.0.0.0.0.21.0.0.0.0.0.0.0.0.0.1"/>
+                                                                                        <circle r="0.56699997"  style="fill:#00b400;fill-opacity:1" cy="2.8329999" id="circle7626-1-3" cx="1.772" gorn="0.2.0.0.0.0.0.0.0.0.0.0.21.0.0.0.0.0.0.0.0.0.2"/>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
