@@ -91,18 +91,28 @@ void EpdIf7in5::DelayMs(unsigned int delaytime) {
 }
 
 void EpdIf7in5::SpiTransfer(unsigned char data) {
+    if (_CS_Pin != SPI_SS) {
     digitalWrite(_CS_Pin, LOW);
     SPI.transfer(data);
     digitalWrite(_CS_Pin, HIGH);
+    } else {
+        SPI.transfer(data);   // hardware CS
+    }
 }
 
 int EpdIf7in5::IfInit(void) {
-    // pinMode(_CS_PIN, OUTPUT);
     pinMode(_RES_Pin, OUTPUT);
     pinMode(_DC_Pin, OUTPUT);
     pinMode(_BUSY_Pin, INPUT); 
     SPI.begin();
     SPI.beginTransaction(SPISettings(7000000, MSBFIRST, SPI_DATA_MODE0)); // 7M is the sample rate
+    // If CS is the SPI_SS pin, the SPI peripheral owns it (hardware CS, toggled per frame);
+    // configuring it as GPIO would conflict with SPI and crash. Only drive CS manually
+    // when a different pin is used.
+    if (_CS_Pin != SPI_SS) {
+        pinMode(_CS_Pin, OUTPUT);
+        digitalWrite(_CS_Pin, HIGH);
+    }
     return 0;
 }
 
@@ -134,7 +144,9 @@ int EpdIf7in5::Init(void) {
 
     SendCommand(0x04); //POWER ON
     DelayMs(100);
-    WaitUntilIdle();
+    if (WaitUntilIdle() != 0) {
+        return -1;
+    }
 
     SendCommand(0X00); //PANNEL SETTING
     SendData(0x3F);   //KW-3f   KWR-2F  BWROTP 0f BWOTP 1f
@@ -195,15 +207,37 @@ void EpdIf7in5::SendData(unsigned char data) {
 /**
  *  @brief: Wait until the busy_pin goes HIGH
  */
-void EpdIf7in5::WaitUntilIdle(void) {
+int EpdIf7in5::WaitUntilIdle(void) {
+#if EPD7IN5_IGNORE_BUSY
+    Serial.print("e-Paper BUSY ignored, fixed 5s delay\r\n");
+    DelayMs(5000);
+    return 0;
+#endif
+    const unsigned long timeout_ms = 30000;   // full refresh takes a few seconds
+    unsigned long start = millis();
+    unsigned long last_print = start;
     unsigned char busy;
     Serial.print("e-Paper Busy\r\n ");
     do{
         SendCommand(0x71);
         busy = DigitalRead(_BUSY_Pin);
+        if (busy == 0) {
+            DelayMs(5);
+            if (millis() - last_print >= 5000) {
+                last_print = millis();
+                Serial.print("e-Paper still busy, BUSY pin = 0 (");
+                Serial.print((last_print - start) / 1000);
+                Serial.print("s)\r\n");
+            }
+            if (millis() - start >= timeout_ms) {
+                Serial.print("e-Paper BUSY timeout: BUSY pin never went HIGH. Check wiring/power/panel model.\r\n");
+                return -1;
+            }
+        }
     }while(busy == 0);
     Serial.print("e-Paper Busy Release\r\n ");
     DelayMs(20);
+    return 0;
 }
 
 /**

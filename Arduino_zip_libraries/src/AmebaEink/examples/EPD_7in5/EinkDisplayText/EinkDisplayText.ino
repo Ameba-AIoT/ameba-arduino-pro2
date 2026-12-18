@@ -18,17 +18,24 @@ EpdIf7in5 epd7in5(BUSY_PIN, RST_PIN, DC_PIN, CS_PIN);
 unsigned char image[48000];
 Paint paint(image, 800, 480);    //width should be the multiple of 8
 
+bool epd_ready = false;
+
 void setup() {
     Serial.begin(115200);
     Serial.print("e-Paper init \r\n ");
 
     if (epd7in5.Init() != 0) {
-        Serial.print("e-Paper init failed");
+        Serial.print("e-Paper init failed\r\n");
         return;
     }
+    epd_ready = true;
 }
 
 void loop() {
+    if (!epd_ready) {
+        delay(1000);
+        return;
+    }
     DisplayText();
     epd7in5.Sleep();
 }

@@ -95,6 +95,8 @@ char absolute_filename[128];
 int buttonPin = 2;
 int buttonState = 0;
 
+bool epd_ready = false;
+
 void setup() {
     Epd_display();
     fs.begin();
@@ -105,6 +107,10 @@ void setup() {
 }
 
 void loop() {
+    if (!epd_ready) {
+        delay(1000);
+        return;
+    }
     buttonState = digitalRead(buttonPin);
 
     // check if the pushbutton is pressed. If it is, the buttonState is HIGH:
@@ -313,4 +319,5 @@ void Epd_display() {
             epd7in5.DisplayFrame(paint.GetImage());
         }
     }
+    epd_ready = true;
 }
