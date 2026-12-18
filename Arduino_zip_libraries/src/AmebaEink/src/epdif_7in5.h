@@ -3,6 +3,12 @@
 
 #include <Arduino.h>
 
+// Debug: set to 1 to ignore the BUSY pin and use fixed delays instead.
+// If the panel refreshes with this enabled, SPI/panel are fine and the BUSY signal is the problem.
+#ifndef EPD7IN5_IGNORE_BUSY
+#define EPD7IN5_IGNORE_BUSY 0
+#endif
+
 // Display resolution
 #define EPD_WIDTH       800
 #define EPD_HEIGHT      480
@@ -57,7 +63,7 @@ public:
     static void DelayMs(unsigned int delaytime);
     static void SpiTransfer(unsigned char data);
     int  Init(void);
-    void WaitUntilIdle(void);
+    int  WaitUntilIdle(void);   // returns 0 when idle, -1 on timeout
     void Reset(void);
     void SetLut(void);
     void DisplayFrame(const unsigned char* pbuffer, unsigned long Start_X, unsigned long Start_Y,unsigned long END_X,unsigned long END_Y);
